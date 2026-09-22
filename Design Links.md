@@ -1,0 +1,22 @@
+# Design Links
+
+- https://www.figma.com/file/NsY92RO37M1bijCHsH3XwQ/Pitch-HQ
+- https://www.figma.com/design/IXiYO42xIkWLsVhDl0CNN3/Coin-Game
+- https://www.figma.com/design/IeOsZUtynllAPEUWlfsbQO/CrickExchange
+- https://www.figma.com/design/LYDVQySqmFCZoR9Y0AFPEU/PERTRADE-Portfolio-Management-app
+- https://www.figma.com/file/ADWQ0xCZIc7qBrTHFpY56k/Crickies-Purple
+- https://www.figma.com/file/P23qfeRycKeE5UPDw4GcUr/Quiz-Application
+- https://www.figma.com/file/Prja5luZ7EIAbO5wRroiyf/Toothzy
+- https://www.figma.com/file/TjZdMDSr6HV3QA4mEV1NNx/Toothzy-(Pink)
+- https://www.figma.com/file/PCZguSmVD92j8ojsqPvra5/CRICSTOCKS
+- https://www.figma.com/file/PuCimMUdQr41dDqX3cR7kD/RAS-Clothing-E-commerce
+- https://www.figma.com/file/GODmd6TutZxiM66jpMkM1L/Dream-11-Clone
+- https://www.figma.com/file/fMklf9VA1yXSJc4tPEANdX/STULYFE-EDUCATIONAL-APP
+- https://www.figma.com/file/cdxHHR51orcxxsgTVALYSl/Trading-App
+- https://www.figma.com/file/GM53WaCRidqp9tv4qzfw8K/Cricstock-WEBSITE
+- https://www.figma.com/file/WB78POCFI1iYdV8PdwE44T/Pratik-Agro-Export
+- https://www.figma.com/file/QCU5WeMl2Jdifrl9xhoOdl/To-The-Moon-Game
+- https://www.figma.com/file/AOD3YuyRv8OpuanR64gKjl/The-Perfect-Affair
+- https://www.figma.com/file/GISxZKKQw0DSbfZ7dfru7s/VIPRAJA-TRADING-APP
+- https://www.figma.com/file/bAPj1kIwrOu8PGLaPoG8MI/LOVIN-DATING-APP
+- https://www.figma.com/file/pPIfV6fuummCvglmSlvHHl/Cake-App
