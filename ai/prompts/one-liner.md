@@ -100,9 +100,9 @@
 
 ### Pro Level Interview Preparation
 
-- Give me the top IO most likely behavioral interview questions for [Insert job role]. For each question give an impressive answer using the STAR method, incorporating real stories, achievements, and lessons learned.
+- Give me the top 10 most likely behavioral interview questions for [Insert job role]. For each question give an impressive answer using the STAR method, incorporating real stories, achievements, and lessons learned.
 
-#### Justfile
+### Justfile Coding Prompt
 
 Create or update `justfile` for this project based on the existing project structure, scripts, tooling, and framework conventions.
 
