@@ -1,7 +1,7 @@
 # TypeScript Guidelines
 
-> **Purpose:** TypeScript rules — canonical source for typing. Copy only into TypeScript projects.
-> Referenced by `prompts/coding-principles.md`; typing rules are not restated there.
+> **Purpose:** Master section source for typing rules — canonical here in the library. Paste into a project's `AGENTS.md` (TypeScript section) if the project is TypeScript; do not copy this file into projects. The `AGENTS.md` template inlines this section — keep the two in sync.
+> Typing rules are not restated in Core Principles.
 
 - Use strict TypeScript (`strict: true` in `tsconfig.json`).
 - Use a recent, pinned TypeScript version per project (recorded in `package.json`) — do not float to "latest" mid-project.

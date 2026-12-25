@@ -1,7 +1,7 @@
 # Environment Rules
 
-> **Purpose:** Canonical environment/secrets rules — copy into projects that use environment variables.
-> Applies only where the project has a server/runtime environment; delete for purely static/client-only projects.
+> **Purpose:** Master section source for environment/secrets rules — canonical here in the library. Paste into a project's `AGENTS.md` (Environment & Secrets section) if it uses environment variables; do not copy this file into projects. The `AGENTS.md` template inlines this section — keep the two in sync.
+> Applies only where the project has a server/runtime environment; omit for purely static/client-only projects.
 
 - Local development should run through Docker/Docker Compose where the project defines containers; dependencies should not be installed ad hoc on the host. If the project does not use Docker, follow its `AGENTS.md` Commands instead.
 - Use a `.env` file for environment variables and secrets. Never hardcode secrets in code, and never commit `.env`.

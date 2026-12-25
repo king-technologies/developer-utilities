@@ -1,14 +1,14 @@
 # Code Review
 
-> **Purpose:** Prompt/template for reviewing code in a project.
-> **How to use:** Paste into the agent together with the target diff/files. This file does not restate the rules — it checks the code against them.
+> **Purpose:** Paste-in prompt for reviewing code in a project. Not copied into projects — paste this text into the chat with the diff/files.
+> **How to use:** Fill `{{TARGET}}` (diff, files, or PR). This prompt checks the code against the project's `AGENTS.md`; it assumes no other rules files exist in the project.
 
 ## Checklist
 
-- All rules in the project's `AGENTS.md`, `prompts/coding-principles.md`, and relevant `Programming-skills/<topic>.md` are followed.
+- All rules in this project's `AGENTS.md` (Core Principles + the applicable technology sections) are followed.
 - Code is simple, clean, readable, and well-structured.
 - No dead or unused code (flag it; removal is a follow-up fix, not part of the review itself).
-- Tests exist for important logic and follow `Programming-skills/Testing.md`.
+- Tests exist for important logic and follow the Testing section of `AGENTS.md`, if present.
 - No unrelated changes in the diff.
 
 ## Output format

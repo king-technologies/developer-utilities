@@ -1,8 +1,8 @@
 # Coding Principles
 
-> **Purpose:** Canonical coding principles — copied into projects alongside `AGENTS.md`.
+> **Purpose:** Master section source for Core Principles — canonical here in the library. Paste into a project's `AGENTS.md` (as its Core Principles section) when creating it; do not copy this file into projects. The `AGENTS.md` template inlines this section — keep the two in sync.
 > **Placeholders:** `{{TUTORIALS_DIR}}` below.
-> Technology-specific rules are **not** restated here; see `Programming-skills/<topic>.md` (TypeScript, Testing, Svelte, Tailwind, PWA, env).
+> Technology-specific rules are **not** restated here; they live in their own sections of the project's `AGENTS.md` (TypeScript, Testing, Svelte, Tailwind, PWA, env).
 
 ## Principles
 

@@ -1,7 +1,7 @@
 # Svelte
 
-> **Purpose:** Svelte 5 rules — canonical source for Svelte-specific guidance. Copy only into Svelte projects.
-> Typing rules live in `Typescript.md`; styling rules live in `Tailwind.md`. Neither is restated here.
+> **Purpose:** Master section source for Svelte 5 rules — canonical here in the library. Paste into a project's `AGENTS.md` (Svelte section) if it is a Svelte project; do not copy this file into projects. The `AGENTS.md` template inlines this section — keep the two in sync.
+> Typing rules live in the TypeScript section; styling rules live in the Tailwind section. Neither is restated here.
 
 - `app.d.ts` holds only SvelteKit's `App.*` global interfaces; domain/shared types go in the project's common types location (see `Typescript.md`).
 - Use semantic HTML and accessible controls; touch targets must be one-hand usable on a phone.

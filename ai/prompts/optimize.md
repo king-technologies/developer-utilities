@@ -1,11 +1,11 @@
 # Optimize
 
-> **Purpose:** Prompt/template for a focused performance optimization.
-> **How to use:** Paste together with the target code and any measurements/profiling in `{{METRICS}}`. Placeholders: `{{TARGET}}`, `{{GOAL}}` (e.g. load time, bundle size, query time, re-renders).
+> **Purpose:** Paste-in prompt for a focused performance optimization. Not copied into projects — paste this text into the chat with the target code.
+> **How to use:** Fill `{{TARGET}}`, `{{GOAL}}` (e.g. load time, bundle size, query time, re-renders), and `{{METRICS}}` (measurements/profiling, if any).
 
 ## Task
 
-- Optimize `{{TARGET}}` for `{{GOAL}}`, following the project's `AGENTS.md` and `prompts/coding-principles.md`.
+- Optimize `{{TARGET}}` for `{{GOAL}}`, following this project's `AGENTS.md`.
 - Measure first: name the bottleneck from `{{METRICS}}` (profile, timing, bundle report). If there is no measurement, say what to measure instead of optimizing blindly.
 - Make the smallest change that addresses that bottleneck. No unrelated refactors, no new dependencies.
 - Preserve existing behavior and outputs exactly.

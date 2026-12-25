@@ -1,7 +1,7 @@
 # PWA & Offline
 
-> **Purpose:** Offline/PWA rules — canonical source. Copy only into projects that ship a PWA, then adapt the placeholders.
-> Project-specific instantiations (e.g. a "default workout" flow, demo videos, thumbnails) belong in that project's `AGENTS.md`, not here.
+> **Purpose:** Master section source for offline/PWA rules — canonical here in the library. Paste into a project's `AGENTS.md` (PWA & Offline section) if it ships a PWA, then adapt the placeholders; do not copy this file into projects. The `AGENTS.md` template inlines this section — keep the two in sync.
+> Project-specific instantiations (e.g. a "default workout" flow, demo videos, thumbnails) belong in that project's `AGENTS.md` section, not here.
 
 - Precaching: the app shell and critical assets are precached by the service worker; heavy media (videos, lazy chunks) is cache-first at runtime.
 - Offline contract: the core flow must complete with the network off after the first visit. Verify this explicitly (DevTools offline / airplane mode) before calling a feature done.

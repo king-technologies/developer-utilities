@@ -1,6 +1,6 @@
 # Tailwind CSS Guidelines
 
-> **Purpose:** Tailwind rules — canonical source for styling. Copy only into Tailwind projects.
+> **Purpose:** Master section source for styling rules — canonical here in the library. Paste into a project's `AGENTS.md` (Tailwind section) if it uses Tailwind; do not copy this file into projects. The `AGENTS.md` template inlines this section — keep the two in sync.
 > **Placeholders:** `{{TAILWIND_VERSION}}` (v3 or v4 — setup syntax differs: `@tailwind` directives vs `@import "tailwindcss"`).
 
 - Style with Tailwind utility classes; reuse existing utility combinations instead of duplicating long class strings — extract a shared component/class only when a combination repeats.
